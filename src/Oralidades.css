@@ -1,0 +1,104 @@
+/* Página de Oralidades */
+.navigation .nav-item {
+  border: 0;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.oralidades-page {
+  --oralidade-accent: #c24229;
+  padding-bottom: 48px;
+}
+
+.oralidades-intro {
+  padding: 58px 0 38px;
+  border-bottom: 1px solid var(--line);
+}
+
+.oralidades-intro h2 {
+  margin: 13px 0 12px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5.3rem);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+
+.oralidades-intro h2 em { color: var(--oralidade-accent); }
+.oralidades-intro p { max-width: 560px; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+
+.oralidades-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 58px;
+}
+
+.oralidades-summary > div { padding: 24px 20px 24px 0; display: flex; flex-direction: column; gap: 5px; }
+.oralidades-summary > div + div { border-left: 1px solid var(--line); padding-left: 24px; }
+.oralidades-summary strong { font: 400 2rem "Cormorant Garamond", Georgia, serif; color: var(--oralidade-accent); }
+.oralidades-summary span, .reading-label { color: var(--muted); font-size: .64rem; letter-spacing: .12em; }
+
+.oralidade-block { margin: 0 0 58px; }
+.oralidade-block .section-heading { margin-bottom: 12px; }
+.oralidade-note { color: var(--muted); font-size: .9rem; line-height: 1.6; margin: 0 0 22px; }
+
+.oralidade-text-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.oralidade-text-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 9px;
+  min-height: 142px; padding: 17px; text-align: left; cursor: pointer;
+  color: var(--ink); background: var(--paper); border: 1px solid var(--line);
+  transition: border-color .2s ease, background .2s ease;
+}
+.oralidade-text-card:hover, .oralidade-text-card.selected { border-color: var(--oralidade-accent); }
+.oralidade-text-card.selected { background: color-mix(in srgb, var(--oralidade-accent) 7%, var(--paper)); }
+.oralidade-card-number { color: var(--oralidade-accent); font: 400 1.25rem "Cormorant Garamond", Georgia, serif; }
+.oralidade-text-card strong { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.25rem; font-weight: 500; }
+.oralidade-text-card small { color: var(--muted); font-size: .75rem; }
+.oralidade-text-card em { color: var(--oralidade-accent); font-size: .62rem; font-style: normal; letter-spacing: .1em; text-transform: uppercase; }
+
+.reading-panel { margin-top: 20px; padding: 27px clamp(20px, 4vw, 42px); border: 1px solid var(--line); background: var(--surface, transparent); }
+.reading-panel-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+.reading-panel-heading h3 { margin: 7px 0 0; font: 400 1.8rem "Cormorant Garamond", Georgia, serif; }
+.reading-panel > p { max-width: 850px; margin: 22px auto 4px; font: 400 1.13rem/2 "Source Serif 4", Georgia, serif; white-space: normal; }
+
+.tongue-twister-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.tongue-twister-group { padding: 20px; border: 1px solid var(--line); }
+.tongue-group-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.tongue-group-heading > div { display: flex; gap: 10px; align-items: baseline; }
+.tongue-group-heading > div span { color: var(--oralidade-accent); font: 400 1.2rem "Cormorant Garamond", Georgia, serif; }
+.tongue-group-heading strong { font: 500 1.15rem "Cormorant Garamond", Georgia, serif; }
+.tongue-group-heading small { color: var(--muted); font-size: .68rem; text-align: right; }
+.tongue-twister-group ol { padding-left: 21px; margin: 15px 0 0; }
+.tongue-twister-group li { padding: 0 0 11px 5px; font: 400 .98rem/1.65 "Source Serif 4", Georgia, serif; }
+.tongue-twister-group li:last-child { padding-bottom: 0; }
+
+.practice-guidance { padding: 28px; border: 1px solid var(--line); }
+.practice-guidance h3 { margin: 8px 0 22px; font: 400 1.8rem "Cormorant Garamond", Georgia, serif; }
+.practice-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.practice-steps > div { display: flex; flex-direction: column; gap: 8px; }
+.practice-steps span { color: var(--oralidade-accent); font: 400 1.2rem "Cormorant Garamond", Georgia, serif; }
+.practice-steps strong { font: 500 1.15rem "Cormorant Garamond", Georgia, serif; }
+.practice-steps p { margin: 0; color: var(--muted); font-size: .84rem; line-height: 1.65; }
+.oralidade-library { margin-top: 58px; }
+
+@media (max-width: 760px) {
+  .oralidades-intro { padding-top: 38px; }
+  .oralidade-text-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tongue-twister-list { grid-template-columns: 1fr; }
+  .practice-steps { grid-template-columns: 1fr; gap: 18px; }
+  .reading-panel-heading { flex-direction: column; gap: 8px; }
+}
+
+@media (max-width: 460px) {
+  .oralidades-summary > div { padding-right: 8px; }
+  .oralidades-summary > div + div { padding-left: 12px; }
+  .oralidades-summary span { font-size: .55rem; }
+  .oralidade-text-grid { grid-template-columns: 1fr 1fr; }
+  .oralidade-text-card { padding: 13px; min-height: 130px; }
+  .tongue-group-heading { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .tongue-group-heading small { text-align: left; }
+}
