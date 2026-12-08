@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "./lib/supabase";
 import {
   BookOpen, Brain, CalendarClock, Check, ChevronRight, CircleHelp,
-  RotateCcw, Search, Sparkles, Target, Plus, X
+  Search, Sparkles, Target, Plus, X
 } from "lucide-react";
 import "./Grafia.css";
 
